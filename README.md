@@ -1,1 +1,1 @@
-richvsls.com
+https://richvsls.com
